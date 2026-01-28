@@ -1,0 +1,67 @@
+\documentclass[11pt,twoside,openright]{book}
+
+% Preambolo (pacchetti, layout, font, ecc.)
+\input{tex/preamble}
+
+% Macro e comandi personalizzati
+\input{tex/macros}
+
+\begin{document}
+
+\frontmatter
+
+\pagestyle{plain} 
+
+\input{frontmatter/titlepage}
+\input{frontmatter/copyright}
+\input{frontmatter/acknowledgments}
+
+\hbox{}\newpage
+
+\tableofcontents
+
+\mainmatter
+
+\pagestyle{plain}   % solo numero di pagina in basso, niente “INDICE”
+
+% Introduzione
+\cleardoublepage
+\input{chapters/introduzione} % introduzione.tex
+
+% Capitoli
+\cleardoublepage
+\input{chapters/capitolo_01}    
+\cleardoublepage
+\input{chapters/capitolo_02}   
+\cleardoublepage
+\input{chapters/capitolo_03}    
+\cleardoublepage
+\input{chapters/capitolo_04}    
+\cleardoublepage
+\input{chapters/capitolo_05}    
+\cleardoublepage
+\input{chapters/capitolo_06}    
+\cleardoublepage
+\input{chapters/capitolo_07}    
+\cleardoublepage
+\input{chapters/capitolo_08}  
+\cleardoublepage
+\input{chapters/capitolo_09}    
+\cleardoublepage
+\input{chapters/capitolo_10}  
+% Conclusione
+\cleardoublepage
+\input{chapters/conclusione}  % conclusione.tex
+
+% Appendici
+\appendix
+
+\cleardoublepage
+\input{chapters/appendice1}   % appendice1.tex
+
+% Bibliografia (se prevista)
+%\cleardoublepage
+%\bibliographystyle{plain}
+%\bibliography{bibliografia}
+
+\end{document}

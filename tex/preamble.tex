@@ -1,0 +1,83 @@
+% ------------------------------
+% Preambolo comune (preamble.tex)
+% Per XeLaTeX
+% ------------------------------
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+
+% Lingue
+\setmainlanguage{italian}
+\setotherlanguage{hebrew}
+
+% Font principali (modifica se preferisci altri font)
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+
+% Font ebraico (scegline uno installato sul sistema, es. "Ezra SIL" o altro)
+\newfontfamily\hebrewfont[Script=Hebrew,Scale=1.1]{Ezra SIL}
+
+% Layout pagina: 5x9 pollici
+\usepackage[
+  paperwidth=5in,
+  paperheight=9in,
+  inner=2cm,
+  outer=2cm,
+  top=2.2cm,
+  bottom=2.2cm
+]{geometry}
+
+% Interlinea leggermente aumentata (più leggibile)
+\usepackage{setspace}
+\onehalfspacing
+
+% Simboli e matematica leggera
+\usepackage{amsmath,amssymb}
+
+% Rientro paragrafi e spaziatura
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0.3em}
+
+% Virgolette italiane
+\usepackage[autostyle,italian=guillemets]{csquotes}
+
+% Immagini (se ti serviranno)
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+
+% (Opzionale) stile capitoli più sobrio
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]
+%   {\normalfont\Large\bfseries}
+%   {\thechapter}{1ex}{}
+% \titlespacing*{\chapter}{0pt}{2ex}{2ex}
+
+% (Opzionale) header/footer personalizzati
+% \usepackage{fancyhdr}
+% \pagestyle{fancy}
+% \fancyhf{}
+% \fancyhead[LE,RO]{\thepage}
+% \fancyhead[LO]{\nouppercase{\rightmark}}
+% \fancyhead[RE]{\nouppercase{\leftmark}}
+
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\chapter}[display]
+  {\normalfont\LARGE\bfseries}
+  {\filright\MakeUppercase{\chaptername}~\thechapter}
+  {1ex}
+  {\filright}
+%\titlespacing*{\chapter}{0pt}{*4}{*2}
+\titlespacing*{\chapter}{0pt}{2ex}{2ex}
+
+\usepackage{enumitem}
+
+\usepackage{tocloft}
+
+\renewcommand{\cftchapfont}{\small}
+\renewcommand{\cftchappagefont}{\small}
+
+\setlength{\cftbeforechapskip}{0.3em}
